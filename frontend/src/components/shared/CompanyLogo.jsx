@@ -1,4 +1,4 @@
-const baseUrl = import.meta.env.VITE_BASE_URL || "http://localhost:5000";
+const baseUrl = import.meta.env.VITE_BASE_URL || "https://career-connect-1-nn4u.onrender.com";
 
 const CompanyLogo = ({ logo, company, size = 48, className = "" }) => {
   if (logo) {

@@ -7,7 +7,7 @@ import ResumeUpload from "./ResumeUpload";
 import VideoResumeUpload from "./VideoResumeUpload";
 // CandidateProfile component allows candidates to view and edit their profile information, including personal details, skills, and uploaded documents. It also provides a profile strength overview based on the completeness of the profile.
 // The component uses React hooks for state management and memoization, and it interacts with the backend via the updateProfile service to save changes. It also provides real-time feedback to the user through toast notifications.
-const baseUrl = import.meta.env.VITE_BASE_URL || "http://localhost:5000";
+const baseUrl = import.meta.env.VITE_BASE_URL || "https://career-connect-1-nn4u.onrender.com";
 // Parses a comma-separated string of skills into an array of trimmed, non-empty skill strings.
 const parseSkills = (value) =>
   value

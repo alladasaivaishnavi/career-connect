@@ -5,7 +5,7 @@ let socket;
 export const connectSocket = (userId) => {
   if (!userId) return null;
   if (socket?.connected) return socket;
-  socket = io(import.meta.env.VITE_BASE_URL || "http://localhost:5000", {
+  socket = io(import.meta.env.VITE_BASE_URL || "https://career-connect-1-nn4u.onrender.com", {
     auth: { userId }
   });
   return socket;
