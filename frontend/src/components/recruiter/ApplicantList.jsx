@@ -4,7 +4,7 @@ import { getApplicantsByJob } from "../../services/recruiterService";
 import { useAuth } from "../../context/AuthContext";
 import UpdateApplicationStatus from "./UpdateApplicationStatus";
 
-const baseUrl = import.meta.env.VITE_BASE_URL || "https://career-connect-1-nn4u.onrender.com";
+const baseUrl = import.meta.env.VITE_BASE_URL || "https://career-connect-2-rtj7.onrender.com";
 // ApplicantList component displays a list of applicants for a specific job posting. It fetches the applicants from the backend based on the job ID from the URL parameters and listens for real-time updates on new applications or status changes via WebSocket. The component uses React hooks for state management and side effects, and it provides feedback to the user through toast notifications for any errors encountered during data fetching.
 const ApplicantList = () => {
   const { jobId } = useParams();

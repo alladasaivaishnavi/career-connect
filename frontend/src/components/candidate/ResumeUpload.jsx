@@ -3,7 +3,7 @@ import { toast } from "react-toastify";
 import { useAuth } from "../../context/AuthContext";
 import { uploadResume } from "../../services/authService";
 
-const baseUrl = import.meta.env.VITE_BASE_URL || "https://career-connect-1-nn4u.onrender.com";
+const baseUrl = import.meta.env.VITE_BASE_URL || "https://career-connect-2-rtj7.onrender.com";
 // ResumeUpload component provides a user interface for candidates to upload their PDF resumes. It includes a file input for selecting a PDF file, displays the current resume if available, and shows a progress bar during the upload process. The component interacts with the backend via the uploadResume service and updates the user context upon successful upload, providing feedback through toast notifications.
 const ResumeUpload = ({ embedded = false }) => {
   const { user, setUser } = useAuth();
