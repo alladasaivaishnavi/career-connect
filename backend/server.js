@@ -54,6 +54,7 @@ app.use(express.json());
 app.use(morgan("dev"));
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
+app.get("/", (_req, res) => res.send("CareerConnect API is running..."));
 app.get("/api/health", (_req, res) => res.json({ status: "ok" }));
 app.use("/api/auth", authRoutes);
 app.use("/api/jobs", jobRoutes);
